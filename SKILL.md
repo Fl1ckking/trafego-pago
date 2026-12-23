@@ -1,21 +1,29 @@
 ---
 name: trafego-pago
 description: >
-  Opera tráfego pago no Meta com três estruturas separadas: teste e controle,
-  teto de lance por ângulo, e teste de um criativo por campanha com escala no
-  teto. Use quando for ligar, cortar ou escalar anúncio, escolher a estrutura,
-  ler jornada, ou quando pedirem /trafego-pago.
+  Opera tráfego pago no Meta com duas estruturas: teste e controle, e teto de
+  lance por ângulo. Explica como cada uma funciona e em que caso usar uma ou
+  outra. Use quando for ligar, cortar ou escalar anúncio, escolher a estrutura,
+  ou quando pedirem /trafego-pago.
 ---
 
 # Tráfego pago
 
-Três estruturas. A ordem diz qual a conta usa. Uma conta roda uma. Misturar as três na mesma conta vira caos.
+Estrutura não faz milagre. Ela só organiza o teste. Oferta fraca, criativo que não prende e página que não vende continuam sem vender. De 100 anúncios, 1 ou 2 acertam. Se nenhum gasta, o problema é a oferta, não a montagem da campanha.
+
+Duas estruturas. A conta roda uma. Não mistura as duas na mesma conta.
 
 Uma oferta por conta de anúncio. Uma página por oferta. Não duplica o mesmo anúncio na mesma conta: ele briga consigo no leilão.
 
-Orçamento mudado no mesmo dia reseta o aprendizado. O dia seguinte, inteiro, no valor novo, é que mostra.
+Orçamento mudado no mesmo dia não conta como prova. O dia seguinte, inteiro, no valor novo, é que mostra.
 
-Dia bom e dia ruim existem. A plataforma entrega pros melhores que o orçamento alcança. Subiu a verba, entra gente menos pronta, o número cai. Não é a plataforma que quebrou.
+## Qual usar
+
+Usa teste e controle quando a conta ainda não tem um CPA. Sem esse custo, um teto de lance é chute. Usa também quando a venda não cai no último clique: um criativo prepara, outro fecha dias depois, e cortar o anúncio isolado mata a entrada. O que passa vai pra uma controle só. O teto de lance, nesta estrutura, espera esse CPA existir.
+
+Usa teto de lance quando já se sabe quanto se pode pagar por compra, e o leilão tem que parar acima disso desde o primeiro dia. Os 3 primeiros dias respondem se gasta e se o funil converte. A pré-escala mexe só no orçamento. A escala grande sai do teto e vai pra outra conta.
+
+Nenhuma das duas salva oferta que ninguém quer. As duas leem a mesma coisa no começo: gastou ou não gastou.
 
 ## 1. Teste e controle
 
@@ -83,88 +91,17 @@ Criativo novo não entra dentro da controle. Vira campanha de teste nova. O que 
 
 O teto de lance entra por último, só na controle, e só depois que a conta já tem um CPA. O teto nasce desse CPA. Não começa teste dentro de campanha com teto. Se a controle parou de gastar depois do teto, espera o dia seguinte antes de mexer.
 
-## 2. Teto de lance por ângulo
+## 2. Teto de lance
 
-O teto de lance é o máximo que se paga por compra. O teste já nasce com teto e com orçamento baixo. A pré-escala tira o teto de gasto e deixa o criativo decidir quanto gasta.
+O teto de lance é o máximo que se paga por compra. O teste já nasce com esse teto e com orçamento baixo. A pré-escala tira o limite de gasto e deixa o criativo decidir quanto gasta. O lance não se mexe nessa fase.
 
 Duas montagens, e a conta usa uma:
 
 - Uma campanha, com um conjunto por ângulo.
 - Uma campanha por conjunto.
 
-Nos 3 primeiros dias o que importa é volume e se o funil converte. Não gastar já é resposta. De 100 anúncios, 1 ou 2 acertam. Se 100 não gastam, a oferta é o problema.
+Nos 3 primeiros dias o que importa é volume e se o funil converte. Não gastar já é resposta.
 
-Na pré-escala só sobe o orçamento, de 20% a 50%, e não mexe no lance. Quando instabiliza, reduz até o teto. No exemplo, o teto de gasto fica abaixo de 7 mil por dia. Prefere ficar abaixo do teto.
+Na pré-escala só sobe o orçamento, de 20% a 50%. Quando instabiliza, reduz até o teto. No exemplo, o gasto fica abaixo de 7 mil por dia. O lugar preferido é abaixo do teto, não esticado acima dele.
 
-Escala, acima de 15 mil por dia, é outra conta, sem teto de lance, com os anúncios que gastaram pouco e venderam.
-
-## 3. Um criativo por campanha, escala no teto
-
-Quem está começando não inventa funil. Copia o que já escala.
-
-1. Espiona o que está funcionando.
-2. Modela melhorando: em cada bloco promete mais, faz analogia melhor, põe prova melhor, edita pra prender.
-3. Compra tráfego nesta estrutura.
-
-Descobrir estrutura nova tem custo de descoberta. Repetir o que já vende tem custo de execução. O segundo é mais barato. Criativo, aqui, é fazer melhor o que já funciona. Promete mais, mostra mais prova, explica o mecanismo com mais efeito, escreve mais simples, destaca mais benefício, põe mais número e mais depoimento. Olha o que o orgânico desse público segura hoje pra prender.
-
-A primeira conversão fica mais fácil num produto barato, porque tem mais gente disputando o mesmo cliente. O viés desta estrutura é o produto barato. Produto físico caro, pacote e time comercial existem, e a conta deles é pior na escala.
-
-Nicho que esta estrutura trata como evergreen: saúde, beleza e dinheiro. Relacionamento, nela, perdeu força.
-
-### Teste
-
-Uma campanha CBO 1-1-1 para cada criativo. Uma campanha, um conjunto, um anúncio.
-
-No exemplo, o payout é US$ 80 e o orçamento é US$ 40 por dia, por 2 dias. A conta precisa da própria métrica de início de checkout. No exemplo, esse custo fica entre US$ 15 e US$ 20.
-
-- Dia 1: olha CPM e CPC. Fora da métrica da oferta, descarta o criativo.
-- Dia 2: olha o custo por início de checkout. Não bateu a métrica da oferta, descarta.
-
-Fez uma venda e empatou: troca o gancho pra subir o clique, a taxa de gancho e a taxa de retenção.
-
-Fez 2 vendas ou mais: vai direto pra campanha de teto.
-
-Não joga anúncio novo dentro do teto pra testar. Às vezes ele é bom e não gasta, porque dentro do teto já tem peça melhor.
-
-### Escala
-
-Sobe a escala no fim de semana. Vende mais fácil.
-
-Campanha CBO com teto de lance, no formato 1-X-X. No exemplo, 1 campanha, 1 conjunto e 5 anúncios. O orçamento inicial é 3 vezes o ticket. Com ticket de US$ 80, o orçamento inicial é US$ 240. O lance começa em 1 ticket, US$ 80.
-
-Os 5 anúncios são o original mais 4 variações.
-
-- Imagem: original, gancho de 3 linhas, imagem I, imagem II, imagem III.
-- Vídeo: original, avatar, gancho, manchete, música de fundo.
-
-Mexe o mínimo possível.
-
-Orçamento, no máximo duas vezes no dia:
-
-- ROAS de 2,0 a 2,5: sobe 50% em cada aumento.
-- ROAS de 1,3 a 1,9: sobe 20% em cada aumento.
-
-Lance:
-
-- Fica numa faixa de 20% acima ou abaixo do valor que está gerando venda.
-- Subiu o orçamento e a campanha não gasta o extra: sobe o lance no dia seguinte.
-- Subiu o lance e continua sem gastar: abaixa o lance. O problema é o criativo.
-- Gasta o orçamento rápido e segura o ROAS alto: a peça é um vencedor grande.
-
-Criativo novo que passou no 1-1-1:
-
-- Mesmo ângulo: entra na mesma campanha. Limite de 10 criativos por campanha.
-- Ângulo diferente: abre um conjunto novo dentro da mesma campanha.
-
-A escala que esta estrutura trata como a melhor é US$ 2 mil de gasto por conta, vezes uma quantidade grande de contas.
-
-## Leva em cima do que já vendeu
-
-Vale nas três. A leva seguinte melhora o que vendeu. Não abre outro ângulo no lugar.
-
-Melhora a promessa, a prova, a analogia, a frase mais simples, o mecanismo, o número e o depoimento. No vídeo, usa o que o orgânico desse público segura hoje pra prender.
-
-Trocar só o gancho no mesmo corpo conta como o mesmo anúncio.
-
-Na estrutura 1, cada peça do teste ainda precisa diferir em formato e em texto. Na estrutura 3, o pacote de 5 anúncios da escala é o cardápio: original, gancho, e as outras variações de imagem ou de vídeo listadas lá.
+Escala grande, no exemplo acima de 15 mil por dia, não é esticar o teto. É outra conta, sem teto de lance, com os anúncios que gastaram pouco e venderam.

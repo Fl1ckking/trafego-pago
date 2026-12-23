@@ -1,15 +1,17 @@
 # trafego-pago
 
-Skill de tráfego pago no Meta. Ensina três estruturas separadas para o agente que opera a conta: teste e controle, teto de lance por ângulo, e teste de um criativo por campanha com escala no teto.
+Skill de tráfego pago no Meta. Duas estruturas, e em que caso usar cada uma.
+
+Estrutura não faz milagre. Ela organiza o teste. Oferta, criativo e página é que vendem.
 
 Não cita pessoa, curso nem apelido. As regras estão no `SKILL.md`.
 
-## O que o agente faz com ela
+## As duas
 
-- Monta teste e controle, e corta pelo CPA da conta.
-- Monta o teto de lance por ângulo, com pré-escala e a segunda conta.
-- Monta o teste 1-1-1 e a escala no teto, com o pacote de 5 anúncios.
-- Não mistura as três na mesma conta. A ordem diz qual usar.
+- **Teste e controle.** Campanha nova por teste, uma controle, corte pelo CPA da conta. O teto de lance entra só no fim. Serve quando a conta ainda não tem custo provado, ou quando a venda não cai no último clique.
+- **Teto de lance.** O teste já nasce com o máximo por compra. Três dias pra ver se gasta e se o funil converte. Pré-escala sobe só o orçamento. A escala grande vai pra outra conta, sem teto. Serve quando o custo por compra já é conhecido.
+
+A conta roda uma. Não mistura as duas.
 
 ## Instalar
 
@@ -24,7 +26,3 @@ No Grok, o caminho de skill do projeto é:
 Copia os dois arquivos pra essa pasta, ou clona este repositório com esse nome dentro de `skills`.
 
 O agente chama com `/trafego-pago`. Também entra sozinho quando o pedido for ligar, cortar ou escalar anúncio.
-
-## Repositório
-
-Privado. É o método da operação, não um texto público.
