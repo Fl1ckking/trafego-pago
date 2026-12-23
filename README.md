@@ -1,15 +1,15 @@
 # trafego-pago
 
-Skill de tráfego pago no Meta. Ensina a estrutura de campanha, o corte e a escala para o agente que opera a conta.
+Skill de tráfego pago no Meta. Ensina três estruturas separadas para o agente que opera a conta: teste e controle, teto de lance por ângulo, e teste de um criativo por campanha com escala no teto.
 
 Não cita pessoa, curso nem apelido. As regras estão no `SKILL.md`.
 
 ## O que o agente faz com ela
 
-- Monta teste e controle.
-- Corta pelo gasto e pelo CPA da conta.
-- Escala o orçamento em passo curto.
-- Usa teto de lance só no fim, na controle.
+- Monta teste e controle, e corta pelo CPA da conta.
+- Monta o teto de lance por ângulo, com pré-escala e a segunda conta.
+- Monta o teste 1-1-1 e a escala no teto, com o pacote de 5 anúncios.
+- Não mistura as três na mesma conta. A ordem diz qual usar.
 
 ## Instalar
 
